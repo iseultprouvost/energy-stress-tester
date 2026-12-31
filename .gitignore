@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+# Rebuilt at each update, not stored in the repository
+gas_eu.txt
+docs/
